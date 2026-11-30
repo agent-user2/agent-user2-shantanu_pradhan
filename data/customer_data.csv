@@ -1,0 +1,23 @@
+customer_id,customer_name,annual_income,monthly_income,monthly_expenses,existing_credit_limit,outstanding_balance,credit_score,payment_history,missed_payments,employment_type,account_age_months,previous_credit_limit_changes
+C001,Avery Stone,108000,9000,4200,12000,1800,812,100% on-time in past 12 months,0,Permanent,48,1
+C002,Jordan Ellis,84000,7000,3900,9000,2400,778,100% on-time in past 12 months,0,Permanent,36,0
+C003,Casey Morgan,72000,6000,4100,8000,2600,742,98% on-time in past 12 months,0,Contract,30,1
+C004,Riley Brooks,66000,5500,3800,7000,3100,705,97% on-time in past 12 months,0,Permanent,24,0
+C005,Taylor Quinn,96000,8000,5100,11000,4200,765,100% on-time in past 12 months,0,Permanent,60,2
+C006,Sam Rivera,54000,4500,3200,5000,1800,688,96% on-time in past 12 months,1,Part-time,28,0
+C007,Alex Kim,78000,6500,4700,8500,3900,721,95% on-time in past 12 months,1,Permanent,32,1
+C008,Drew Patel,60000,5000,3600,6500,2200,672,94% on-time in past 12 months,1,Contract,20,0
+C009,Jamie Park,48000,4000,3100,4500,2100,641,92% on-time in past 12 months,1,Part-time,18,0
+C010,Robin Hayes,90000,7500,5600,10000,6200,698,93% on-time in past 12 months,2,Permanent,42,1
+C011,Emery Lane,42000,3500,3000,4000,3300,612,90% on-time in past 12 months,2,Variable,15,0
+C012,Finley Reed,72000,6000,4400,7500,6600,635,89% on-time in past 12 months,2,Contract,26,1
+C013,Lee Carter,54000,4500,3700,5500,5100,598,86% on-time in past 12 months,3,Variable,22,0
+C014,Noah Bennett,36000,3000,2800,3500,3300,548,80% on-time in past 12 months,3,Permanent,40,0
+C015,Blake Foster,30000,2500,2700,3000,2900,522,72% on-time in past 12 months,4,Variable,16,0
+C016,Shay Wallace,66000,5500,4300,6000,5700,585,84% on-time in past 12 months,4,Contract,34,1
+C017,Devon Price,48000,4000,3400,4000,3950,533,76% on-time in past 12 months,5,Part-time,14,0
+C018,Micah Bell,96000,8000,5000,10000,9800,705,91% on-time in past 12 months,1,Permanent,54,1
+C019,Arden Fox,60000,5000,4200,5500,5300,661,88% on-time in past 12 months,2,Variable,19,0
+C020,Reese Cole,78000,6500,5900,7500,7100,619,85% on-time in past 12 months,3,Contract,27,1
+C021,Kai Perry,132000,11000,6500,15000,6000,824,100% on-time in past 12 months,0,Permanent,72,2
+C022,Oakley Gray,36000,3000,1900,3000,900,738,98% on-time in past 12 months,0,Variable,13,0

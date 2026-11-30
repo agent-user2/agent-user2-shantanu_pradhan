@@ -1,0 +1,19 @@
+Policy CP001: Customers with credit scores above 750 and no missed payments in the previous 12 months may qualify for a credit limit increase, subject to affordability and account review.
+
+Policy CP002: Customers with credit utilization above 80% require additional financial assessment before any credit limit increase.
+
+Policy CP003: Customers with debt-to-income ratio above 50% are not eligible for credit limit increases.
+
+Policy CP004: Customers with three or more missed payments in the previous six months must be considered high risk and are not eligible for a credit limit increase.
+
+Policy CP005: Customers with credit scores below 550 may be considered for credit limit reduction or suspension based on repayment history and the overall account review.
+
+Policy CP006: A credit limit increase requires an account age of at least 12 months, positive monthly disposable income, a verified repayment record, and no unresolved high-risk policy finding.
+
+Policy CP007: Customers with credit utilization above 90% and negative monthly disposable income should be considered for a credit limit reduction.
+
+Policy CP008: A credit limit must not be increased when required financial information is missing or invalid; obtain complete information before reconsidering.
+
+Policy CP009: Customers with four or more missed payments in the previous six months require immediate escalation and may have their credit facility suspended pending manual review.
+
+These are fictional rules created solely for a capstone demonstration. They are not actual banking regulations or advice.
